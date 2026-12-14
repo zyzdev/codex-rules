@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "execution-planning-rules",
+  "version": "1.0.0",
+  "description": "在 Codex 工作階段評估 session、模型與協作方式，並以互動選項確認切換建議。"
+}

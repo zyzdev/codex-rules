@@ -1,0 +1,10 @@
+{
+  "name": "zyzdev-codex-rules",
+  "interface": { "displayName": "zyzdev Codex Rules" },
+  "plugins": [{
+    "name": "execution-planning-rules",
+    "source": { "source": "local", "path": "./plugins/execution-planning-rules" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Productivity"
+  }]
+}
